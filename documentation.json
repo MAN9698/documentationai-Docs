@@ -65,12 +65,12 @@
                 "path": "02"
               },
               {
-                "title": "03 - 04 星門神、命盤",
-                "path": "03-04"
+                "title": "03 - 星門神、命盤",
+                "path": "03"
               },
               {
-                "title": "八門詳解",
-                "path": "page"
+                "title": "04 - 八門詳解",
+                "path": "04A"
               },
               {
                 "title": "05 - 命盤例、單宮斷",
@@ -122,5 +122,11 @@
       "src": "styles/navbar-button.css"
     }
   ],
-  "initialRoute": "introduction"
+  "initialRoute": "introduction",
+  "redirects": [
+    {
+      "source": "/page",
+      "destination": "/04A"
+    }
+  ]
 }
